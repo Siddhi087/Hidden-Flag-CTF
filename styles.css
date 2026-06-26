@@ -1,0 +1,67 @@
+:root {
+  color-scheme: dark;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  background: #07111f;
+  color: #f4f7fb;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  display: grid;
+  place-items: center;
+  background: linear-gradient(135deg, #07111f, #12253c);
+}
+
+.page {
+  width: min(90vw, 760px);
+  padding: 2rem;
+}
+
+.hero,
+.card {
+  background: rgba(255, 255, 255, 0.08);
+  border: 1px solid rgba(255, 255, 255, 0.14);
+  border-radius: 18px;
+  padding: 2rem;
+  box-shadow: 0 20px 45px rgba(0, 0, 0, 0.25);
+  margin-bottom: 1.2rem;
+}
+
+.eyebrow {
+  text-transform: uppercase;
+  letter-spacing: 0.3em;
+  color: #6fc7ff;
+  font-size: 0.84rem;
+}
+
+h1,
+h2 {
+  margin: 0 0 0.6rem;
+}
+
+.intro,
+.challenge,
+.card p {
+  line-height: 1.6;
+  font-size: 1.02rem;
+}
+
+button {
+  margin-top: 1rem;
+  padding: 0.8rem 1.1rem;
+  border: none;
+  border-radius: 999px;
+  cursor: pointer;
+  background: #6fc7ff;
+  color: #04111d;
+  font-weight: 700;
+}
+
+button:hover {
+  transform: translateY(-1px);
+}
